@@ -24,7 +24,7 @@ p{margin-top:24px}button{color:white;background:#143664;border:1px solid #fff9;b
      const buf=new Uint8Array(await res.arrayBuffer());
      return crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.subarray(12));
    }
-   const {template,data}=JSON.parse(new TextDecoder().decode(await load('film16.bin')));
+   const {template,data}=JSON.parse(new TextDecoder().decode(await load('film17.bin')));
    let items=[],done=0;
    // Decode the small prints as they arrive, before the star starts moving.
    const prints=new Map();
